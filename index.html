@@ -13,9 +13,9 @@
 <body>
   <header class="header">
     <a class="logo" href="#home">Nayan<span>.</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="nav">
-      <a class="active" href="#home">Home</a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">☰</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a class="active" href="#home" aria-current="location">Home</a>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
@@ -39,7 +39,7 @@
         </div>
         <div class="socials">
           <a href="https://github.com/nayanmalankiya2" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/nayan-malankiya1/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bs4WjlLlgTHGDfQxZRxRBrw%3D%3D" aria-label="LinkedIn profile placeholder">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/nayanmalankiya" target="_blank" rel="noreferrer">LinkedIn</a>
         </div>
       </div>
       <div class="hero-card">
@@ -63,7 +63,7 @@
       <div class="about-grid">
         <div class="glass-card">
           <p>
-            I'm a BCA student at VNSGU with a strong interest in web development.
+            I'm a BCA student at Vivekanand College for Advanced Computer &amp; Information Science with a strong interest in web development.
             I enjoy creating practical projects, understanding how applications
             work, and improving my coding skills through hands-on practice.
           </p>
@@ -104,27 +104,17 @@
       </div>
       <div class="projects-grid">
         <article class="project-card">
-          <div class="project-top"><span class="project-number">01</span><span class="project-type">Web App</span></div>
-          <h3>Student Performance System</h3>
-          <p>A student academic performance management application with records, subjects, marks and CRUD operations.</p>
+          <div class="project-top"><span class="project-number">01</span><span class="project-type">PHP Web App</span></div>
+          <h3>Student Performance Index</h3>
+          <p>An academic records application that manages subjects and marks, calculates grades, and generates performance reports.</p>
           <div class="project-tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
-          <a href="#" target="_blank" rel="noreferrer" class="project-link">View on GitHub →</a>
         </article>
 
-        <!--<article class="project-card">
-          <div class="project-top"><span class="project-number">02</span><span class="project-type">JavaScript</span></div>
-          <h3>Calculator</h3>
-          <p>A clean calculator project built to practice JavaScript logic, events and interactive UI behavior.</p>
-          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-          <a href="#" class="project-link">Add GitHub link →</a>
-        </article>-->
-
         <article class="project-card">
-          <div class="project-top"><span class="project-number">03</span><span class="project-type">Coming Soon</span></div>
-          <h3>React Project</h3>
-          <p>A React-based project can be added here as you build it while learning components, state, hooks and APIs.</p>
-          <div class="project-tags"><span>React</span><span>JavaScript</span><span>API</span></div>
-          <a href="#" class="project-link">Add project link →</a>
+          <div class="project-top"><span class="project-number">02</span><span class="project-type">React Web App</span></div>
+          <h3>Student Academic Performance Index</h3>
+          <p>A full-stack application with separate dashboards for administrators, faculty, and students to manage or view academic records.</p>
+          <div class="project-tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span></div>
         </article>
       </div>
     </section>
@@ -140,6 +130,7 @@
           <div>
             <p class="timeline-date">Current</p>
             <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>VIVEKANAND COLLEGE FOR ADVANCED COMPUTER &amp; INFORMATION SCIENCE</p>
             <p>Veer Narmad South Gujarat University (VNSGU)</p>
           </div>
         </div>
@@ -160,9 +151,11 @@
         <h2>Let's build something useful.</h2>
         <p>I'm open to learning opportunities, projects and web development internships.</p>
         <div class="contact-actions">
-          <a class="btn primary" href="mailto:nayan@example.com">Email Me</a>
+          <a id="email-link" class="btn primary" href="mailto:nayanmalankiya1@gmail.com">Email Me</a>
           <a class="btn secondary" href="https://github.com/nayanmalankiya2" target="_blank" rel="noreferrer">GitHub</a>
+          <button id="copy-email" class="btn secondary" type="button" hidden>Copy Email</button>
         </div>
+        <div id="copy-status" class="copy-status" role="status"></div>
       </div>
     </section>
   </main>
@@ -171,7 +164,7 @@
     <p>© <span id="year"></span> Nayan Malankiya. Built with HTML, CSS & JavaScript.</p>
   </footer>
 
-  <button id="topBtn" class="top-btn" aria-label="Back to top">↑</button>
+  <button id="topBtn" class="top-btn" type="button" aria-label="Back to top">↑</button>
   <script src="script.js"></script>
 </body>
 </html>
